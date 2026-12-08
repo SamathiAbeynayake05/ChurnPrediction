@@ -1,4 +1,7 @@
 echo ".venv/
 .idea/
 .ipynb_checkpoints/
+models/*.joblib
+.ipynb_checkpoints/
+.idea/
 __pycache__/" > .gitignore
